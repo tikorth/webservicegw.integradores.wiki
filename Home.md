@@ -2,7 +2,7 @@
 
 ![](https://www.korth.com.br/media/k2/items/cache/47674e109b85ae6495880f2604f34f58_XL.jpg)
 
-Documentação para integrador com o WebService Guardian Web, detalha cada aspecto das APIs citando as URIs https://github.com/tikorth/webservicegw.integradores/blob/main/WebService%20GuardianWeb%20-%20Doc%20Integradores.pdf
+Documentação para integrador com o WebService Guardian Web, detalha cada aspecto das APIs citando as URIs [Documentação](https://github.com/tikorth/webservicegw.integradores/blob/main/WebService%20GuardianWeb%20-%20Doc%20Integradores.pdf)
 
 Exemplo usando o bash - Ilustra como integrar com WebService Guardian usando, com autenticação e download dos abastecimentos usando apenas shell script nativo do Linux https://github.com/tikorth/webservicegw.integradores/blob/main/WebService%20GuardianWeb%20-%20Exemplo%20usando%20bash.pdf
 
