@@ -4,6 +4,9 @@
 **Blog da Korth**
 [Blog Korth](https://www.korth.com.br/blog)
 
+**Linkedin**
+[Linkedin Korth RFID](https://www.linkedin.com/company/korthrfid/mycompany/)
+
 **Guardian Web**
 [Guardian Web](https://www.guardianweb.com.br/entrar)
 
