@@ -10,7 +10,7 @@ Exemplos de autenticação em vias de obter o token JWT nas linguagens C#, Java,
 
 Exemplo de um objeto JSON que representa um conjunto de abastecimentos/transferências https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json
 
-Canal de atendimento ao integrador
-Skype ti.korth
-WhatsApp (16) 99181-9405
-email ti@korth.com.br
+Canais de atendimento ao integrador
+* Skype ti.korth
+* WhatsApp (16) 99181-9405
+* email ti@korth.com.br
