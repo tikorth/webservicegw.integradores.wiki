@@ -1,4 +1,4 @@
-## Documentação para integradores para o webservice do Guardian Web
+## Documentação para integradores Guardian Web
 
 Documentação para integrador com o WebService Guardian Web, detalha cada aspecto das APIs citando as URIs https://github.com/tikorth/webservicegw.integradores/blob/main/WebService%20GuardianWeb%20-%20Doc%20Integradores.pdf
 
