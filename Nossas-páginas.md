@@ -4,7 +4,9 @@
 
 [Blog Korth](https://www.korth.com.br/blog)
 
-[Guardian Web](https://www.guardianweb.com.br/entrar)
+[Guardian Web plataforma de controle de abastecimento](https://www.guardianweb.com.br/entrar)
+
+[Guardian Web página de apresentação da solução Android](https://controleabastecimentofrota.com.br/korthguardian/)
 
 [APP Guardian Web no Google Play](https://play.google.com/store/apps/details?id=br.com.korth.guardianweb)
 
