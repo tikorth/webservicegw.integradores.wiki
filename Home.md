@@ -1,6 +1,6 @@
 ## Documentação para integradores Guardian Web
 
-![](https://www.korth.com.br/media/k2/items/cache/47674e109b85ae6495880f2604f34f58_XL.jpg)
+![](https://korth.com.br/wordpress2022/wp-content/uploads/2022/01/MockupWebsiteKorth_05.png)
 
 Documentação do WebService Guardian Web, detalha cada aspecto das APIs citando as URIs [Documentação](https://github.com/tikorth/webservicegw.integradores/blob/main/WebService%20GuardianWeb%20-%20Doc%20Integradores.pdf)
 
