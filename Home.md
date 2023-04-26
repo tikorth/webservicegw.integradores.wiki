@@ -8,6 +8,9 @@ Exemplos de autenticação em vias de obter o token JWT nas linguagens C#, Java,
 
 Exemplo de um objeto JSON que representa um conjunto de abastecimentos/transferências [abastecimentos.json](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
 
+Exemplo de autenticação e acesso a API de abastecimentos através do Postman, basta importar o exemplo 
+(https://github.com/tikorth/webservicegw.integradores/blob/main/Guardian%20Web%20Apresenta%C3%A7%C3%A3o%20da%20API.json)
+
 **Nota importante ao integrador**
 
 A autenticação só se presta para geração do token,  com vida útil de **10 minutos** e havendo um l**imite de 24 tokens por dia**, sendo esse limite de tokens diferente conforme modalidade de assinatura do cliente. 
