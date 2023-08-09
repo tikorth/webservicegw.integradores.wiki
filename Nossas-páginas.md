@@ -8,6 +8,8 @@
 
 [APP Guardian Web no Google Play](https://play.google.com/store/apps/details?id=br.com.korth.guardianweb)
 
+[MCK Controle de abastecimento](https://mckabastecimento.com.br/)
+
 # Nossas redes sociais
 
 [Linkedin](https://www.linkedin.com/company/korthrfid/mycompany/)
