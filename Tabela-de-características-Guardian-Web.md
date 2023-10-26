@@ -35,3 +35,5 @@
 * Autenticação no WebService (integradores e mobile) JWT Auth
 * Principal linguagem de programação utilizada Java
 * API de integração é versionada visando garantir retrocompatibilidade por um longo período, versionada por URI
+
+Copyright Stargazer Techonology
