@@ -1,4 +1,4 @@
-# Nossas páginas
+# Páginas do parceiro Korth RFID
 
 [Korth RFID](https://www.korth.com.br/)
 
