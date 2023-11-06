@@ -1,0 +1,1 @@
+[Copyright Stargazer Technology LLC](https://stargazer-technology.com/)
