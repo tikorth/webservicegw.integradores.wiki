@@ -1,6 +1,6 @@
 ## Documentação para integradores Guardian Web
 
-Documentação do WebService Guardian Web, detalha cada aspecto das APIs citando as URIs [Documentação](https://drive.google.com/file/d/1PaPuLZxYLIeW9D_OjTZ4DJn4dRmAcrN3/view?usp=drive_link)
+Documentação do WebService Guardian Web, detalha cada aspecto das APIs citando as URIs [Documentação](https://drive.google.com/file/d/1ohOILkJBFhwh1vhFB1MC6BkY7U-fZdv-/view?usp=drive_link)
 
 Integração com o WebService Guardian usando apenas scripts bash, desde a autenticação ao download dos abastecimentos  [Linux bash script](https://github.com/tikorth/webservicegw.integradores/blob/main/WebService%20GuardianWeb%20-%20Exemplo%20usando%20bash.pdf)
 
