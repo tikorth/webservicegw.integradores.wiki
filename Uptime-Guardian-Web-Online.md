@@ -1,0 +1,1 @@
+[Uptime do servidor Guardian Web Online](https://stats.uptimerobot.com/p7xO1SQN9A/795643186)
