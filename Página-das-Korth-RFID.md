@@ -8,7 +8,7 @@
 
 [APP Guardian Web no Google Play](https://play.google.com/store/apps/details?id=br.com.korth.guardianweb)
 
-[MCK Controle de abastecimento](https://mckabastecimento.com.br/)
+[Fortfill Controle de abastecimento](https://fortfill.com.br/)
 
 # Nossas redes sociais
 
