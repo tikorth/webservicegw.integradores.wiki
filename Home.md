@@ -1,6 +1,6 @@
 ## Documentação para integradores Guardian Web
 
-Documentação do WebService Guardian Web, detalha cada aspecto das APIs citando as URIs [Documentação](https://drive.google.com/file/d/1llcb2WebfF5ImPplVRR0M4aPt3ifeAen/view?usp=drive_link)
+Documentação do WebService Guardian Web, detalha cada aspecto das APIs citando as URIs [Documentação](https://drive.google.com/file/d/1SE-AI-Lduje2Nsh3jEFrFOys2IGU5hl5/view?usp=drive_link)
 
 Exemplo de um objeto **JSON que representa um conjunto de abastecimentos/transferências** [abastecimentos.json](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json) [abastecimentos.json]
 
