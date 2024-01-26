@@ -1,6 +1,6 @@
 ## Documentação para integradores Guardian Web
 
-Documentação no formato PDF do WebService Guardian Web, dados para acesso a API de abastecimento 
+Documentação no formato PDF do WebService Guardian Web, dados para acesso requisição do token de autenticação e acesso a API de abastecimento 
 
 [Documentação em PDF](https://drive.google.com/file/d/1bRw4QIi9_3n3ES0BMiTD6NGTF2Nz0bW6/view?usp=sharing)
 
