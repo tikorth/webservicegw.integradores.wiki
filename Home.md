@@ -13,7 +13,7 @@ A partir de 08/01/2024, a nossa API adotará uma nova política para a publicaç
 
 _Importante: Este documento foi elaborado presumindo que o leitor já possui conhecimentos e experiência prática em áreas específicas, incluindo o acesso a APIs REST, manipulação de token JWT, a manipulação de dados no formato JSON e o desenvolvimento de integrações com bancos de dados do lado do cliente_
 
-Referências
+**Referências**
 
 * [O que é um API REST](https://www.redhat.com/pt-br/topics/api/what-is-a-rest-api)
 
