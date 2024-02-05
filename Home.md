@@ -2,7 +2,7 @@
 
 Documentação no formato PDF do WebService Guardian Web, dados para requisição do token de autenticação e acesso a API de abastecimento 
 
-[Documentação em PDF](https://drive.google.com/file/d/1bRw4QIi9_3n3ES0BMiTD6NGTF2Nz0bW6/view?usp=sharing)
+[Documentação em PDF](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
 
 Exemplo de um objeto **JSON que representa um conjunto de abastecimentos/transferências** (atenção campos podem variar conforme perfil do cliente) 
 
