@@ -1,30 +1,20 @@
-## Documentação para integradores Guardian Web
+## Documentation for Guardian Web Integrators
 
-Documentação no formato PDF do WebService Guardian Web, dados para requisição do token de autenticação e acesso a API de abastecimento 
+PDF documentation of the Guardian Web WebService, data for requesting the authentication token and access to the fueling API
 
-[Documentação em PDF](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
+[PDF Documentation](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
 
-Exemplo de um objeto **JSON que representa um conjunto de abastecimentos/transferências** (atenção campos podem variar conforme perfil do cliente) 
+Example of a JSON object representing a set of fuelings/transfers (note fields may vary according to the customer's profile)
 
-[JSON exemplo](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
+[JSON example](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
 
 
-**Nota ao integrador**
+**Note to the integrator**
 
-A autenticação só se presta para geração do token,  com vida útil de **10 minutos** e havendo um l**imite de 24 tokens por dia**, sendo esse limite de tokens diferente conforme modalidade de assinatura do cliente. 
+Authentication is only used for token generation, with a lifespan of 10 minutes and a limit of 24 tokens per day, this token limit varies according to the customer's subscription type.
 
-A partir de 08/01/2024, a nossa API adotará uma nova política para a publicação de dados de abastecimentos. Após uma consulta inicial por uma aplicação cliente, esses dados de abastecimento não serão mais disponibilizados(por padrão) em consultas subsequentes. Essa mudança foi implementada para atender aos pedidos de clientes que preferem não gerenciar o rastreamento de dados já processados no lado do cliente.
+Starting from 01/2024, our API will adopt a new policy for the publication of fueling data. After an initial query by a client application, this fueling data will no longer be available (by default) in subsequent queries. This change was implemented to accommodate requests from customers who prefer not to manage the tracking of data already processed on the client side.
 
-**Premissas**
+**Assumptions**
 
-Este documento foi elaborado presumindo que o leitor já possui conhecimentos e experiência prática em áreas específicas, incluindo o acesso a APIs REST, manipulação de token JWT, a manipulação de dados no formato JSON e o desenvolvimento de integrações com bancos de dados do lado do cliente
-
-**Referências**
-
-* [O que é um API REST](https://www.redhat.com/pt-br/topics/api/what-is-a-rest-api)
-
-* [Introdução ao JSON](https://www.json.org/json-pt.html)
-
-* [Content-Type](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Type)
-
-* [Postman API Plataform](https://www.postman.com/)
+This document was prepared assuming that the reader already has knowledge and practical experience in specific areas, including accessing REST APIs, handling JWT tokens, manipulating data in JSON format, and developing integrations with client-side databases.
