@@ -1,4 +1,4 @@
-Documentos e guias diversos no formato PDF disponíveis no Google Drive
+Documentos e guias diversos no formato PDF disponíveis no Google Drive em português Brasil
 
 **Temas**
 * WebService
