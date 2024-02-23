@@ -1,39 +1,38 @@
-O documento abaixo citado contém orientações para geração dos arquivos JSON que **permite ao apoio técnico realizar uma carga inicial** de dados cadastrais junto a plataforma Guardian Web.
+The document referenced below provides guidance for generating JSON files that **allow technical support to perform an initial data upload** to the Guardian Web platform.
 
-[Documentação em PDF com modelos dos JSON requeridos](https://drive.google.com/file/d/1bRw4QIi9_3n3ES0BMiTD6NGTF2Nz0bW6/view?usp=drive_link)
+[PDF documentation with models of the required JSON](https://drive.google.com/file/d/1bRw4QIi9_3n3ES0BMiTD6NGTF2Nz0bW6/view?usp=drive_link)
 
-Os arquivos JSON podem ser enviados direto aos contatos técnicos citados ao final do documento, via suporte técnico no Brasil ou direto para a Stargazer. Será feita uma pré-carga em uma base de dados de testes e havendo sucesso essa será feita na base final do cliente.
-
+The JSON files can be sent directly to the technical contacts mentioned at the end of the document, via technical support in Brazil or directly to Stargazer. A pre-load will be done on a test database, and if successful, it will be applied to the client's final database.
 
 ***
 
-Este documento é um guia prático para clientes que desejam realizar a migração de suas bases de dados cadastrais para o sistema Guardian Web de maneira automatizada. Para assegurar uma transição eficiente e sem contratempos, é essencial que os cadastros sejam fornecidos no formato JSON. Este formato deve seguir as nomenclaturas e as regras específicas detalhadas neste manual.
+This document is a practical guide for clients who wish to migrate their registration databases to the Guardian Web system in an automated manner. To ensure an efficient and smooth transition, it is essential that the registrations are provided in the JSON format. This format must follow the nomenclatures and specific rules detailed in this manual.
 
-É importante ressaltar que os dados fornecidos precisam estar em conformidade com o padrão JSON, seguindo os exemplos e orientações apresentados nas seções subsequentes. As datas devem estar no formato ISO-8601. 
-	
-Adicionalmente, os campos que representam valores decimais devem aderir ao padrão internacional, utilizando o ponto como separador decimal.
+It is important to emphasize that the data provided must comply with the JSON standard, following the examples and guidelines presented in the subsequent sections. Dates must be in the ISO-8601 format.
 
-Os arquivos devem ser gerados em UTF-8 com especial atenção aos caracteres especiais. Use aspas duplas onde for necessário.
+Additionally, fields representing decimal values must adhere to the international standard, using a dot as the decimal separator.
 
-Atenção aos tipos dos dados, caso envie campos numéricos ou lógicos entre aspas duplas o sistema não vai importar os dados, o tipo dos dados devem ser rigorosamente respeitados.
+Files must be generated in UTF-8 with special attention to special characters. Use double quotes where necessary.
 
-### Atenção as regras de estrutura e tipos, respeite rigorosamente as regras e tipos dos campos.
+Pay attention to the types of data; if you send numeric or logical fields in double quotes, the system will not import the data, and the data types must be strictly adhered to.
+
+### Pay attention to structure and type rules, strictly adhere to the rules and field types..
 
 `[`
 
         `{`
 
-            `"codigo": 402,` **CAMPOS NUMÉRICOS NÃO DEVEM SER APRESENTADOS ENTRE ASPAS**
+            `"codigo": 402,` **NUMERIC FIELDS SHOULD NOT BE ENCLOSED IN QUOTES**
 
-            `"admissao": "2023-01-12",`  **DATAS DEVEM ESTAR NO FORMATO ISO-8601 ENTRE ASPAS DUPLAS**
+            `"admissao": "2023-01-12",`  **DATES MUST BE IN ISO-8601 FORMAT ENCLOSED IN DOUBLE QUOTES**
 
-           ` "nome": "João Paulo", `     **VALORES DE STRING DEVEM SER GERADOS EM UTF-8**
+           ` "nome": "João Paulo", `     **STRING VALUES MUST BE GENERATED IN UTF-8**
 
             `"inscricao": "AC85S5",`
 
-            `"ativo": true, `            **CAMPOS LÓGICOS(BOLEANOS) DEVEM SER true OU false**
+            `"ativo": true, `            **LOGICAL (BOOLEAN) FIELDS MUST BE true OR false**
 
-            `"salario": 1500.50	`       **CAMPOS NUMÉRICOS COM DECIMAL SEPARADOR DEVE SER PONTO**
+            `"salario": 1500.50	`       **NUMERIC FIELDS WITH DECIMAL SEPARATOR MUST BE A DOT**
 
        ` },`
 
@@ -43,7 +42,7 @@ Atenção aos tipos dos dados, caso envie campos numéricos ou lógicos entre as
 
            ` "nome": "Aline Martins",`
 
-            `"inscricao": null,`         **SE FOR NECESSÁRIO EXPRESSAR UM VALOR NULO USE  null**
+            `"inscricao": null,`         **IF IT IS NECESSARY TO EXPRESS A NULL VALUE USE null**
 
             `"ativo": true,`
 
