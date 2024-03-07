@@ -2,7 +2,9 @@
 
 PDF documentation of the Guardian Web WebService, data for requesting the authentication token and access to the fueling API
 
-[PDF Documentation](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
+[PDF Documentação PT/BR](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
+
+[PDF Documentation ES](https://drive.google.com/file/d/1nUZ_NV3kzQwyjS1hPzSh6VtzrWTje-FS/view?usp=drive_link)
 
 Example of a JSON object representing a set of fuelings/transfers (note fields may vary according to the customer's profile)
 
