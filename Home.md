@@ -10,6 +10,7 @@ Example of a JSON object representing a set of fuelings/transfers (note fields m
 
 [JSON example](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
 
+[Postman sample collection](https://drive.google.com/file/d/1SRqzRzy6Qvi0v-JTvzJC22kFQ604A0jw/view?usp=drive_link)
 
 **Note to the integrator**
 
