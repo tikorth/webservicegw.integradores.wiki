@@ -12,6 +12,10 @@ Example of a JSON object representing a set of fuelings/transfers (note fields m
 
 [Postman sample collection](https://drive.google.com/file/d/1SRqzRzy6Qvi0v-JTvzJC22kFQ604A0jw/view?usp=drive_link)
 
+Guias para todos os recursos da solução Guardian Web
+
+[Guardian Web plataforma de guias](https://guardianweb.com.br/guias/)
+
 **Note to the integrator**
 
 Authentication is only used for token generation, with a lifespan of 10 minutes and a limit of 24 tokens per day, this token limit varies according to the customer's subscription type.
