@@ -1,6 +1,6 @@
 The document referenced below provides guidance for generating JSON files that **allow technical support to perform an initial data upload** to the Guardian Web platform.
 
-[PDF documentation with models of the required JSON](https://drive.google.com/file/d/1bRw4QIi9_3n3ES0BMiTD6NGTF2Nz0bW6/view?usp=drive_link)
+[PDF documentation with models of the required JSON](https://guardianweb.com.br/guias/web/carga_de_dados.pdf)
 
 The JSON files can be sent directly to the technical contacts mentioned at the end of the document, via technical support in Brazil or directly to Stargazer. A pre-load will be done on a test database, and if successful, it will be applied to the client's final database.
 
