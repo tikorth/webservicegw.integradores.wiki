@@ -6,6 +6,17 @@ Documentação em PDF do WebService Guardian Web com dados para solicitação do
 
 [Documentação em PDF PT/BR](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
 
+**Agente IA de apoio ao integrador (beta)**
+
+Agente IA em fase beta, especializado em temas técnicos sobre o Guardian Web, como integração, segurança e outros tópicos técnicos
+
+[Agente IA em fase beta](https://stargazertechnology.app.n8n.cloud/webhook/14ea2832-874f-417d-9671-6823ce48d1ce/chat)
+
+
+Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento
+
+[Documentação em PDF PT/BR](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
+
 **Exemplos JSON/Postman**
 
 Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferências (observe que os campos podem variar de acordo com o perfil do cliente)
