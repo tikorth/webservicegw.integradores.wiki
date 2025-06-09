@@ -18,7 +18,7 @@ Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferê
 
 [Plataforma de guias Guardian Web](https://guardianweb.com.br/guias/)
 
-**Observação para o integrador**
+**Observação**
 
 A autenticação é usada apenas para geração de tokens, com tempo de vida útil de 10 minutos e limite de 24 tokens por dia. Esse limite de tokens varia de acordo com o tipo de assinatura do cliente. Não esqueça informar o header do content-type junto as requisições.
 
