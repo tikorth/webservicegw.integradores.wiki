@@ -1,9 +1,12 @@
 ## Documentação para Integradores Web Guardian (Brasil)
 
+**Documentação**
+
 Documentação em PDF do WebService Guardian Web, dados para solicitação do token de autenticação e acesso à API de abastecimento
 
 [Documentação em PDF PT/BR](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
 
+**Exemplos JSON/Postman**
 
 Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferências (observe que os campos podem variar de acordo com o perfil do cliente)
 
@@ -11,13 +14,13 @@ Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferê
 
 [Coleção exemplo para importar no Postman(autenticação e abastecimentos) ](https://drive.google.com/file/d/1SRqzRzy6Qvi0v-JTvzJC22kFQ604A0jw/view?usp=drive_link)
 
-Guias os usuários da solução Guardian Web
+**Guias os usuários da solução Guardian Web**
 
 [Plataforma de guias Guardian Web](https://guardianweb.com.br/guias/)
 
 **Observação para o integrador**
 
-A autenticação é usada apenas para geração de tokens, com tempo de vida útil de 10 minutos e limite de 24 tokens por dia. Esse limite de tokens varia de acordo com o tipo de assinatura do cliente.
+A autenticação é usada apenas para geração de tokens, com tempo de vida útil de 10 minutos e limite de 24 tokens por dia. Esse limite de tokens varia de acordo com o tipo de assinatura do cliente. Não esqueça informar o header do content-type junto as requisições.
 
 A partir de 01/2024, nossa API adotará uma nova política para a publicação de dados de abastecimento. Após uma consulta inicial por um aplicativo cliente, esses dados de abastecimento não estarão mais disponíveis (por padrão) em consultas subsequentes. Essa alteração foi implementada para atender às solicitações de clientes que preferem não gerenciar o rastreamento de dados já processados ​​no lado do cliente.
 
