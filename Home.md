@@ -2,7 +2,7 @@
 
 **Documentação**
 
-Documentação em PDF do WebService Guardian Web, dados para solicitação do token de autenticação e acesso à API de abastecimento
+Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento
 
 [Documentação em PDF PT/BR](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
 
