@@ -9,9 +9,9 @@ Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferê
 
 [Exemplo JSON](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
 
-[Exemplo Postman coleção](https://drive.google.com/file/d/1SRqzRzy6Qvi0v-JTvzJC22kFQ604A0jw/view?usp=drive_link)
+[Coleção exemplo para importar no Postman(autenticação e abastecimentos) ](https://drive.google.com/file/d/1SRqzRzy6Qvi0v-JTvzJC22kFQ604A0jw/view?usp=drive_link)
 
-Guias para todos os recursos da solução Guardian Web
+Guias os usuários da solução Guardian Web
 
 [Plataforma de guias Guardian Web](https://guardianweb.com.br/guias/)
 
