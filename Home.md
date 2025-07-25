@@ -38,3 +38,46 @@ A partir de 01/2024, nossa API adotará uma nova política para a publicação d
 **Premissas**
 
 Este documento foi preparado pressupondo que o leitor já tenha conhecimento e experiência prática em áreas específicas, incluindo acesso a APIs REST, manipulação de tokens JWT, manipulação de dados em formato JSON e desenvolvimento de integrações com bancos de dados do lado do cliente.
+
+<html>
+<body>
+<!--StartFragment-->
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+--
+<script type="module">
+import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+ 
+ 
+createChat({
+webhookUrl: 'https://stargazertechnology.app.n8n.cloud/webhook/4a42cb0e-2920-4956-a6b3-9c1a31ac0669/chat',
+webhookConfig: {
+method: 'POST',
+headers: {}
+},
+target: '#n8n-chat',
+mode: 'window',
+chatInputKey: 'chatInput',
+chatSessionKey: 'sessionId',
+loadPreviousSession: true,
+metadata: {},
+showWelcomeScreen: false,
+defaultLanguage: 'en',
+initialMessages: [
+'Olá! 👋',
+'Eu sou o Agente 99'
+],
+i18n: {
+en: {
+title: 'Agente 99',
+subtitle: "Posso te ajudar em qualquer tema.",
+footer: '',
+getStarted: 'New Conversation',
+inputPlaceholder: 'Escreva aqui sua dúvida',
+},
+},
+});
+</script>
+
+<!--EndFragment-->
+</body>
+</html>
