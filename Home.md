@@ -6,11 +6,11 @@ Documentação em PDF do WebService Guardian Web com dados para solicitação do
 
 [Documentação em PDF PT/BR](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
 
-**Agente IA de apoio ao integrador (beta)**
+**Agente IA de apoio ao integrador**
 
 Agente IA em fase beta, especializado em temas técnicos sobre o Guardian Web, como integração, segurança e outros tópicos técnicos
 
-[Agente IA em fase beta](https://stargazertechnology.app.n8n.cloud/webhook/14ea2832-874f-417d-9671-6823ce48d1ce/chat)
+[Agente IA sobre integração][(https://stargazertechnology.app.n8n.cloud/webhook/14ea2832-874f-417d-9671-6823ce48d1ce/chat](https://stargazertechnology.app.n8n.cloud/webhook/4be2e2e8-dc5d-4248-a384-3a6eceeddc69/chat))
 
 
 Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento
