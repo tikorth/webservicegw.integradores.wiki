@@ -8,7 +8,7 @@ Documentação em PDF do WebService Guardian Web com dados para solicitação do
 
 **Agente IA de apoio ao integrador**
 
-Agente IA em fase beta, especializado em temas técnicos sobre o Guardian Web, como integração, segurança e outros tópicos técnicos
+Agente IA, especializado em temas técnicos sobre o Guardian Web, como integração, segurança e outros tópicos técnicos
 
 [Agente IA sobre integração](https://stargazertechnology.app.n8n.cloud/webhook/4be2e2e8-dc5d-4248-a384-3a6eceeddc69/chat)
 
