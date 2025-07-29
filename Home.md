@@ -10,7 +10,10 @@ Documentação em PDF do WebService Guardian Web com dados para solicitação do
 
 Agente IA, especializado em temas técnicos sobre o Guardian Web, como integração, segurança e outros tópicos técnicos
 
-[Agente IA sobre integração](https://stargazertechnology.app.n8n.cloud/webhook/4be2e2e8-dc5d-4248-a384-3a6eceeddc69/chat)
+[Agente IA Web](https://stargazertechnology.app.n8n.cloud/webhook/4be2e2e8-dc5d-4248-a384-3a6eceeddc69/chat)
+
+[Agente IA Telegram](t.me/gw_integradores_bot)
+
 
 Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento
 
