@@ -44,11 +44,6 @@ Agente IA, especializado em temas técnicos sobre o Guardian Web, como integraç
 
 [Agente IA Web](https://stargazertechnology.app.n8n.cloud/webhook/4be2e2e8-dc5d-4248-a384-3a6eceeddc69/chat)
 
-
-Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento
-
-[Documentação em PDF PT/BR](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
-
 **Guias os usuários da solução Guardian Web**
 
 [Plataforma de guias Guardian Web](https://guardianweb.com.br/guias/)
