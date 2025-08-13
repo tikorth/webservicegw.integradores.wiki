@@ -1,5 +1,16 @@
 ## Documentação para Integradores Web Guardian (Brasil)
 
+**Exemplo de autenticação**
+```
+curl --location 'https://www.guardianweb.online/webservicev1gw/v1/autenticar' \
+--header 'Content-Type: application/json' \
+--header 'Accept: application/json' \
+--data-raw '{
+    "login": "seulogin",
+    "senha": "suasenha"
+}'
+```
+
 **Documentação**
 
 Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento
@@ -38,14 +49,3 @@ A partir de 01/2024, nossa API adotará uma nova política para a publicação d
 **Premissas**
 
 Este documento foi preparado pressupondo que o leitor já tenha conhecimento e experiência prática em áreas específicas, incluindo acesso a APIs REST, manipulação de tokens JWT, manipulação de dados em formato JSON e desenvolvimento de integrações com bancos de dados do lado do cliente.
-
-**Exemplo de autenticação**
-```
-curl --location 'https://www.guardianweb.online/webservicev1gw/v1/autenticar' \
---header 'Content-Type: application/json' \
---header 'Accept: application/json' \
---data-raw '{
-    "login": "seulogin",
-    "senha": "suasenha"
-}'
-```
