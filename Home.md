@@ -28,9 +28,7 @@ curl --location 'https://www.guardianweb.online/webservicev1gw/v2/listar/abastec
 --header 'Accept: application/json'
 ```
 
-Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferências (observe que os campos podem variar de acordo com o perfil do cliente)
-
-[Exemplo JSON](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
+Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferências (observe que os campos podem variar de acordo com o perfil do cliente) : [Exemplo JSON](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
 
 **Documentação**
 
