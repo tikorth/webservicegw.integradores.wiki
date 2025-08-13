@@ -1,4 +1,4 @@
-**Mais dúvidas acione nosso suporte aos integradores e TI**
+**Mais dúvidas acione nosso suporte aos integradores e TI** [Canais de suporte ao integrador e TI](https://github.com/tikorth/webservicegw.integradores/wiki/Suporte-para-integrador-(Am%C3%A9rica-do-Sul))
 
 O documento referenciado abaixo fornece orientações para a geração de arquivos JSON que permitem ao suporte técnico realizar um **carregamento inicial** de dados para a plataforma Guardian Web.
 
