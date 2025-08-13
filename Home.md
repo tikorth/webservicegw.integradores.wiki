@@ -28,6 +28,10 @@ curl --location 'https://www.guardianweb.online/webservicev1gw/v2/listar/abastec
 --header 'Accept: application/json'
 ```
 
+Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferências (observe que os campos podem variar de acordo com o perfil do cliente)
+
+[Exemplo JSON](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
+
 **Documentação**
 
 Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento
@@ -44,14 +48,6 @@ Agente IA, especializado em temas técnicos sobre o Guardian Web, como integraç
 Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento
 
 [Documentação em PDF PT/BR](https://drive.google.com/file/d/1Xsucu_XSX8c4x0NR3keAeYk2AVFmpEfF/view?usp=drive_link)
-
-**Exemplos JSON/Postman**
-
-Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferências (observe que os campos podem variar de acordo com o perfil do cliente)
-
-[Exemplo JSON](https://github.com/tikorth/webservicegw.integradores/blob/main/abastecimentos.json)
-
-[Coleção exemplo para importar no Postman(autenticação e abastecimentos) ](https://drive.google.com/file/d/1SRqzRzy6Qvi0v-JTvzJC22kFQ604A0jw/view?usp=drive_link)
 
 **Guias os usuários da solução Guardian Web**
 
