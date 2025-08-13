@@ -16,38 +16,23 @@ Files must be generated in UTF-8 with special attention to special characters. U
 
 Pay attention to the types of data; if you send numeric or logical fields in double quotes, the system will not import the data, and the data types must be strictly adhered to.
 
-### Pay attention to structure and type rules, strictly adhere to the rules and field types..
-
-`[`
-
-        `{`
-
-            `"codigo": 402,` **NUMERIC FIELDS SHOULD NOT BE ENCLOSED IN QUOTES**
-
-            `"admissao": "2023-01-12",`  **DATES MUST BE IN ISO-8601 FORMAT ENCLOSED IN DOUBLE QUOTES**
-
-           ` "nome": "João Paulo", `     **STRING VALUES MUST BE GENERATED IN UTF-8**
-
-            `"inscricao": "AC85S5",`
-
-            `"ativo": true, `            **LOGICAL (BOOLEAN) FIELDS MUST BE true OR false**
-
-            `"salario": 1500.50	`       **NUMERIC FIELDS WITH DECIMAL SEPARATOR MUST BE A DOT**
-
-       ` },`
-
-        `{`
-
-            `"codigo": 403,`
-
-           ` "nome": "Aline Martins",`
-
-            `"inscricao": null,`         **IF IT IS NECESSARY TO EXPRESS A NULL VALUE USE null**
-
-            `"ativo": true,`
-
-            `"salario": 8754.23`	
-
-        `}`
-
-`]`
+### Atenção às regras de estrutura e tipo: siga rigorosamente as regras e tipos de campos..
+```
+[
+    {
+        "codigo": 402,        // CAMPOS NUMÉRICOS NÃO DEVEM ESTAR ENTRE ASPAS
+        "admissao": "2023-01-12",  // DATAS DEVEM ESTAR NO FORMATO ISO-8601 ENTRE ASPAS DUPLAS
+        "nome": "João Paulo", // VALORES DE STRING DEVEM SER GERADOS EM UTF-8
+        "inscricao": "AC85S5",
+        "ativo": true,        // CAMPOS LÓGICOS (BOOLEAN) DEVEM SER true OU false
+        "salario": 1500.50    // CAMPOS NUMÉRICOS COM SEPARADOR DECIMAL DEVEM USAR PONTO
+    },
+    {
+        "codigo": 403,
+        "nome": "Aline Martins",
+        "inscricao": null,    // PARA VALORES NULOS UTILIZE null
+        "ativo": true,
+        "salario": 8754.23
+    }
+]
+```
