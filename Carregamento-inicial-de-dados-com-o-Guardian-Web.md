@@ -1,20 +1,20 @@
-The document referenced below provides guidance for generating JSON files that **allow technical support to perform an initial data upload** to the Guardian Web platform.
+O documento referenciado abaixo fornece orientações para a geração de arquivos JSON que permitem ao suporte técnico realizar um carregamento inicial de dados para a plataforma Guardian Web.
 
-[PDF documentation with models of the required JSON](https://guardianweb.com.br/guias/web/carga_de_dados.pdf)
+[Documentação em PDF com modelos dos JSONs necessários](https://guardianweb.com.br/guias/web/carga_de_dados.pdf)
 
-The JSON files can be sent directly to the technical contacts mentioned at the end of the document, via technical support in Brazil or directly to Stargazer. A pre-load will be done on a test database, and if successful, it will be applied to the client's final database.
+Os arquivos JSON podem ser enviados diretamente aos contatos técnicos mencionados no final do documento, via suporte técnico no Brasil ou diretamente para a Stargazer. Uma pré-carga será realizada em um banco de dados de teste e, caso bem-sucedida, será aplicada ao banco de dados final do cliente.
 
 ***
 
-This document is a practical guide for clients who wish to migrate their registration databases to the Guardian Web system in an automated manner. To ensure an efficient and smooth transition, it is essential that the registrations are provided in the JSON format. This format must follow the nomenclatures and specific rules detailed in this manual.
+Este documento é um guia prático para clientes que desejam migrar suas bases de cadastros para o sistema Guardian Web de forma automatizada. Para garantir uma transição eficiente e sem problemas, é essencial que os cadastros sejam fornecidos no formato JSON. Este formato deve seguir as nomenclaturas e regras específicas detalhadas neste manual.
 
-It is important to emphasize that the data provided must comply with the JSON standard, following the examples and guidelines presented in the subsequent sections. Dates must be in the ISO-8601 format.
+É importante enfatizar que os dados fornecidos devem estar em conformidade com o padrão JSON, seguindo os exemplos e diretrizes apresentados nas seções subsequentes. As datas devem estar no formato ISO-8601.
 
-Additionally, fields representing decimal values must adhere to the international standard, using a dot as the decimal separator.
+Além disso, campos que representem valores decimais devem seguir o padrão internacional, utilizando ponto como separador decimal.
 
-Files must be generated in UTF-8 with special attention to special characters. Use double quotes where necessary.
+Os arquivos devem ser gerados em UTF-8, com atenção especial aos caracteres especiais. Utilize aspas duplas onde necessário.
 
-Pay attention to the types of data; if you send numeric or logical fields in double quotes, the system will not import the data, and the data types must be strictly adhered to.
+Atente-se aos tipos de dados; se enviar campos numéricos ou lógicos entre aspas duplas, o sistema não importará os dados, e os tipos devem ser respeitados estritamente.
 
 ### Atenção às regras de estrutura e tipo: siga rigorosamente as regras e tipos de campos..
 ```
