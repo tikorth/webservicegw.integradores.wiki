@@ -11,6 +11,15 @@ curl --location 'https://www.guardianweb.online/webservicev1gw/v1/autenticar' \
 }'
 ```
 
+**Exemplo de retorno de token**
+```
+{
+    "dados": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cC..."
+    },
+    "erros": []
+}
+```
 **Exemplo de acesso aos dados de abastecimento**
 ```
 curl --location 'https://www.guardianweb.online/webservicev1gw/v2/listar/abastecimentos?dataIni=2025-08-01&dataFim=2025-08-07&referencia=data_abast&allData=false' \
