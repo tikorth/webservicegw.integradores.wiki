@@ -40,7 +40,7 @@ Guardian IA, especializado em temas técnicos sobre o Guardian Web, como integra
 
 **Guias os usuários da solução Guardian Web**
 
-[Plataforma de guias Guardian Web](https://guardianweb.com.br/guias/)
+Fornece ampla documentação para o usuário final, com guias separados por tema : [Plataforma de guias Guardian Web](https://guardianweb.com.br/guias/)
 
 **Observação**
 
