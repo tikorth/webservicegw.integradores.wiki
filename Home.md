@@ -1,6 +1,6 @@
 ## Documentação para Integradores Web Guardian (Brasil)
 
-** Exemplo de autenticação**
+**Exemplo de autenticação**
 ```
 curl --location 'https://www.guardianweb.online/webservicev1gw/v1/autenticar' \
 --header 'Content-Type: application/json' \
