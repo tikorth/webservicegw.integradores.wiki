@@ -44,7 +44,7 @@ Fornece ampla documentação para o usuário final, com guias separados por tema
 
 **Observação**
 
-A autenticação é usada apenas para geração de tokens, com tempo de vida útil de 10 minutos e limite de 24 tokens por dia. Esse limite de tokens varia de acordo com o tipo de assinatura do cliente. Não esqueça informar o header do content-type junto as requisições.
+A autenticação é usada apenas para geração de tokens, com tempo de vida útil de 55 minutos e limite de 24 tokens por dia. Esse limite de tokens varia de acordo com o tipo de assinatura do cliente. Não esqueça informar o header do content-type junto as requisições.
 
 A partir de 01/2024, nossa API adotará uma nova política para a publicação de dados de abastecimento. Após uma consulta inicial por um aplicativo cliente, esses dados de abastecimento não estarão mais disponíveis (por padrão) em consultas subsequentes. Essa alteração foi implementada para atender às solicitações de clientes que preferem não gerenciar o rastreamento de dados já processados ​​no lado do cliente.
 
