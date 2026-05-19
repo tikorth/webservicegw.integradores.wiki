@@ -55,7 +55,11 @@ Este documento foi preparado pressupondo que o leitor já tenha conhecimento e e
 **Uso do “de para”**
 
 	O conceito de “de/para” é amplamente utilizado em integrações de sistemas para representar a relação entre dados de dois ambientes diferentes. Ele funciona como uma camada de tradução ou correspondência entre informações que possuem estruturas, regras ou identificadores distintos.
+
 	Em cenários de integração, é comum que cada sistema possua sua própria lógica de identificação dos registros. Por exemplo, um sistema interno pode identificar um cliente pelo código 12345, enquanto o sistema parceiro utiliza o identificador A-9987. Embora ambos representem a mesma entidade, os códigos não são compatíveis entre si. Nesse contexto, surge a necessidade de criar um segundo identificador, específico para a integração.
+
 	O objetivo desse identificador adicional é permitir que os sistemas consigam manter o vínculo entre os registros sem alterar as chaves originais de cada ambiente. Assim, preserva-se a autonomia de cada sistema e reduz-se o impacto de mudanças internas.
+
 	É importante destacar que o cliente, parceiro ou integrador deve considerar previamente a possibilidade de necessidade de um mecanismo de “de/para” durante o planejamento da integração. Essa necessidade não deve ser tratada como exceção, mas sim como parte natural do processo de integração entre sistemas distintos. Em muitos cenários, a existência de identificadores diferentes entre as plataformas é inevitável, tornando necessária a criação de uma camada de correspondência para garantir consistência, rastreabilidade e sincronização correta dos dados.
+
 	Em termos arquiteturais, esse mecanismo funciona como uma camada de desacoplamento entre os sistemas integrados, garantindo maior flexibilidade, manutenção simplificada e estabilidade operacional.
