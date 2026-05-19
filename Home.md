@@ -32,7 +32,7 @@ Exemplo de um objeto JSON representando um conjunto de abastecimentos/transferê
 
 **Documentação**
 
-Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento : [Documentação em PDF PT/BR](https://drive.google.com/file/d/19yjLElU_n8VvNCLXL7UJ2hRSHSflw0JA/view?usp=drive_link)
+Documentação em PDF do WebService Guardian Web com dados para solicitação do token de autenticação e acesso à API de abastecimento : [Documentação em PDF PT/BR](https://drive.google.com/file/d/1H7DeHKfH3J7JFLWg7ENkCRm9AjrzC5s3/view?usp=sharing)
 
 **Guardian IA - Agente de apoio ao integrador**
 
