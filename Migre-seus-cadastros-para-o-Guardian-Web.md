@@ -1,6 +1,6 @@
 O documento referenciado abaixo fornece orientações para a geração de arquivos JSON que permitem ao suporte técnico realizar um **carregamento inicial** de dados para a plataforma Guardian Web.
 
-[Documentação em PDF com modelos dos JSONs necessários](https://guardianweb.com.br/guias/web/carga_de_dados.pdf)
+[Documentação em PDF com modelos dos JSONs necessários](https://guardianweb.com.br/guias/migracao/carga_de_dados.pdf)
 
 Os arquivos JSON podem ser enviados diretamente aos contatos técnicos mencionados no final do documento, via suporte técnico no Brasil ou diretamente para a Stargazer. Uma pré-carga será realizada em um banco de dados de teste e, caso bem-sucedida, será aplicada ao banco de dados final do cliente.
 
